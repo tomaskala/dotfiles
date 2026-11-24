@@ -26,7 +26,6 @@ packages:
       - 'git-delta'
       - 'nvim'
       - 'shellcheck'
-      - 'zellij'
       # Go development
       - 'go'
       # Media
