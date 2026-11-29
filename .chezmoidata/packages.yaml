@@ -29,7 +29,7 @@ packages:
       # Go development
       - 'go'
       # Media
-      - 'hugo'
+      - 'pandoc'
       - 'typst'
     casks:
       - 'firefox'
